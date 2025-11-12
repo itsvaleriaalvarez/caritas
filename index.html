@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex justify-between items-center py-4">
+            
+            <div class="md:hidden">
+                <button id="mobile-menu-button" type="button" class="p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-red-500" aria-controls="mobile-menu" aria-expanded="false">
+                    <span class="sr-only">Abrir menú principal</span>
+                    <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                    <svg class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="flex-1 flex justify-center md:flex-shrink-0">
+                <a href="index.html">
+                    <img src="assets/logocaritas.png" alt="Cáritas Bolivia Logo" class="h-30 w-auto">
+                </a>
+            </div>
+
+            <div class="md:hidden h-6 w-6"></div> 
+        </div>
+        <head>
+            <style>
+                /* --- ESTILOS NECESARIOS PARA EL EFECTO FLIP --- */
+                .card-inner {
+                    transition: transform 0.8s;
+                    transform-style: preserve-3d;
+                }
+                .flipped .card-inner {
+                    transform: rotateY(180deg);
+                }
+                .card-front,
+                .card-back {
+                    backface-visibility: hidden;
+                }
+                .card-back {
+                    transform: rotateY(180deg);
+                }
+                /* --- FIN ESTILOS FLIP --- */
+            </style>
+        </head>
+
+        <nav class="hidden md:flex md:justify-center md:space-x-8 pb-4 border-t border-gray-100 pt-4">
+            <a href="sobrecaritas.html" class="text-gray-900 hover:text-red-600 font-medium">Sobre Cáritas</a>
+            <a href="programaypastorales.html" class="text-gray-900 hover:text-red-600 font-medium">Programa y Pastorales</a>
+            <a href="involúcrate.html" class="text-gray-900 hover:text-red-600 font-medium">Involúcrate</a>
+            <a href="redcaritas.html" class="text-gray-900 hover:text-red-600 font-medium">Red Cáritas</a>
+            <a href="comunicación" class="text-gray-900 hover:text-red-600 font-medium">Comunicación</a>
+            <a href="transparencia.html" class="text-gray-900 hover:text-red-600 font-medium">Transparencia</a>
+        </nav>
+    </div>
+
+    <div class="md:hidden hidden" id="mobile-menu">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+            <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-red-600">Sobre Cáritas</a>
+            <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-red-600">Programa y Pastorales</a>
+            <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-red-600">Involúcrate</a>
+            <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-red-600">Red Cáritas</a>
+            <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-red-600">Comunicación</a>
+            <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50 hover:text-red-600">Transparencia</a>
+        </div>
+    </div>
+</header>
+<main>
+    <div class="relative h-[500px] overflow-hidden" id="slider-container">
+        
+        <div class="flex h-full transition-transform duration-700 ease-in-out" id="main-slider">
+            
+            <div class="min-w-full h-full bg-cover bg-center relative" style="background-image: url('assets/header.png');">
+                <div class="absolute inset-0 bg-black opacity-50"></div>
+                <div class="absolute inset-0 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center">
+                    <div class="max-w-lg text-white">
+                        <h1 class="text-4xl sm:text-5xl font-extrabold mb-4 leading-tight">
+                            Promoviendo la fe y el desarrollo humano en Bolivia
+                        </h1>
+                        <p class="text-base sm:text-lg mb-8">
+                            Cáritas Bolivia es una organización de la Iglesia Católica dedicada a la solidaridad, el servicio y la defensa de la dignidad humana. A través de programas sociales y pastorales, acompañamos a las comunidades más vulnerables.
+                        </p>
+                        <a href="#" class="inline-block px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 transition duration-150 ease-in-out">
+                            Hazte voluntario
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="min-w-full h-full bg-cover bg-center relative" style="background-image: url('assets/header1.png');">
+                <div class="absolute inset-0 bg-red-800 opacity-60"></div>
+                <div class="absolute inset-0 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center">
+                    <div class="max-w-lg text-white">
+                        <h1 class="text-4xl sm:text-5xl font-extrabold mb-4 leading-tight">
+                            Nuestra Respuesta Humanitaria
+                        </h1>
+                        <p class="text-base sm:text-lg mb-8">
+                            Estamos presentes en emergencias. Respondemos con rapidez a desastres naturales, llevando ayuda vital y reconstruyendo comunidades afectadas.
+                        </p>
+                        <a href="#" class="inline-block px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-600 hover:bg-green-700 transition duration-150 ease-in-out">
+                            Ver Campañas
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="min-w-full h-full bg-cover bg-center relative" style="background-image: url('assets/desarrollo humano Integral.jpg');">
+                <div class="absolute inset-0 bg-blue-800 opacity-60"></div>
+                <div class="absolute inset-0 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center">
+                    <div class="max-w-lg text-white">
+                        <h1 class="text-4xl sm:text-5xl font-extrabold mb-4 leading-tight">
+                            Transforma una vida con tu Donación
+                        </h1>
+                        <p class="text-base sm:text-lg mb-8">
+                            Tu aporte sostiene nuestros proyectos de educación, salud e inclusión. Únete a nuestra misión y siembra esperanza en Bolivia.
+                        </p>
+                        <a href="#" class="inline-block px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-500 hover:bg-orange-600 transition duration-150 ease-in-out">
+                            Donar Ahora
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <button id="prev-slide" class="absolute top-1/2 left-4 transform -translate-y-1/2 bg-black/30 text-white p-3 rounded-full hover:bg-black/50 transition z-20">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button id="next-slide" class="absolute top-1/2 right-4 transform -translate-y-1/2 bg-black/30 text-white p-3 rounded-full hover:bg-black/50 transition z-20">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        
+    </div>
+    
+    </main><script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // ... (Tu código existente para el menú móvil va aquí) ...
+    
+            const slider = document.getElementById('main-slider');
+            const slides = slider.querySelectorAll(':scope > div'); // Selecciona todos los divs directos (los slides)
+            const prevBtn = document.getElementById('prev-slide');
+            const nextBtn = document.getElementById('next-slide');
+            
+            let currentSlide = 0;
+            const totalSlides = slides.length;
+            
+            function updateSlider() {
+                // Calcula el desplazamiento basado en el índice de la diapositiva y usa la propiedad transform de CSS
+                slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+            }
+            
+            // Manejo del botón Anterior
+            prevBtn.addEventListener('click', () => {
+                currentSlide = currentSlide === 0 ? totalSlides - 1 : currentSlide - 1;
+                updateSlider();
+            });
+            
+            // Manejo del botón Siguiente
+            nextBtn.addEventListener('click', () => {
+                currentSlide = currentSlide === totalSlides - 1 ? 0 : currentSlide + 1;
+                updateSlider();
+            });
+            
+            // Función para el autoplay (opcional)
+            // setInterval(() => {
+            //     currentSlide = currentSlide === totalSlides - 1 ? 0 : currentSlide + 1;
+            //     updateSlider();
+            // }, 5000); // Cambia cada 5 segundos
+    
+            // Inicializamos el slider en la posición correcta
+            updateSlider();
+        });
+    </script>
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <h2 class="text-3xl sm:text-4xl font-extrabold text-center text-red-700 mb-12">
+        Programas destacados
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-8">
+        
+        <div class="card-container w-full h-64 [perspective:1000px] cursor-pointer">
+            <div class="card-inner relative w-full h-full text-center">
+                
+                <div class="card-front absolute w-full h-full rounded-lg overflow-hidden shadow-lg">
+                    <img class="absolute inset-0 w-full h-full object-cover" 
+                         src="/Users/estudiante/Desktop/tailwind caritas/assets/desarrollo humano Integral.jpg" 
+                         alt="Personas trabajando en el campo">
+                    <div class="absolute inset-0 bg-black opacity-60"></div>
+                    
+                    <div class="relative p-6 flex flex-col justify-end h-full text-white">
+                        <h3 class="text-xl font-bold mb-2">
+                            Impulsemos proyectos de formación, salud comunitaria y desarrollo humano integral.
+                        </h3>
+                       
+                    </div>
+                </div>
+
+                <div class="card-back absolute w-full h-full flex flex-col justify-center items-center 
+                            bg-red-700 text-white rounded-lg shadow-lg p-6 text-center">
+                    <h3 class="text-2xl font-bold mb-4">
+                        Desarrollo Humano
+                    </h3>
+                    <p class="text-base leading-relaxed mb-6">
+                        Nuestra misión es empoderar a las comunidades con herramientas de capacitación, microemprendimiento y acceso a la salud preventiva.
+                    </p>
+                    <a href="#" class="inline-block px-4 py-2 text-sm font-medium rounded-md text-red-700 bg-white hover:bg-gray-200 transition duration-150">
+                        Ver más
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="card-container w-full h-64 [perspective:1000px] cursor-pointer">
+            <div class="card-inner relative w-full h-full text-center">
+                
+                <div class="card-front absolute w-full h-full rounded-lg overflow-hidden shadow-lg">
+                    <img class="absolute inset-0 w-full h-full object-cover" 
+                         src="/Users/estudiante/Desktop/tailwind caritas/assets/ayuda comunitaria.jpg" 
+                         alt="Padre e hijo estudiando">
+                    <div class="absolute inset-0 bg-black opacity-60"></div>
+
+                    <div class="relative p-6 flex flex-col justify-end h-full text-white">
+                        <h3 class="text-xl font-bold mb-2">
+                            Próximas acciones para la educación y desarrollo social
+                        </h3>
+                       
+                    </div>
+                </div>
+
+                <div class="card-back absolute w-full h-full flex flex-col justify-center items-center 
+                            bg-red-700 text-white rounded-lg shadow-lg p-6 text-center">
+                    <h3 class="text-2xl font-bold mb-4">
+                        Educación y Fe
+                    </h3>
+                    <p class="text-base leading-relaxed mb-6">
+                        Trabajamos para llevar formación y esperanza a niños y jóvenes en zonas rurales, fortaleciendo sus capacidades para el futuro.
+                    </p>
+                    <a href="#" class="inline-block px-4 py-2 text-sm font-medium rounded-md text-red-700 bg-white hover:bg-gray-200 transition duration-150">
+                        Ver más
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+        
+    </div>
+</section>
+    </div>
+</section>
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="grid md:grid-cols-3 gap-8">
+        
+        <div>
+            <img class="w-full h-auto rounded-lg shadow-xl mb-6" src="/Users/estudiante/Desktop/tailwind caritas/assets/educación y desarrollo social .jpg" alt="Jóvenes trabajando en madera">
+            <h3 class="text-3xl font-bold text-red-700 mb-4">Educación y desarrollo social</h3>
+            <p class="text-gray-700 mb-8 leading-relaxed">
+                Impulsamos proyectos de formación, salud comunitaria y desarrollo humano integral. Creemos que la educación y la capacitación son claves para que las personas y comunidades construyan un futuro digno y sostenible.
+            </p>
+        </div>
+
+        <div>
+            <img class="w-full h-auto rounded-lg shadow-xl mb-6" src="/Users/estudiante/Desktop/tailwind caritas/assets/inclusión de personas.jpg" alt="Dos personas conversando con empatía">
+            <h3 class="text-3xl font-bold text-red-700 mb-4">Inclusión y justicia social</h3>
+            <p class="text-gray-700 mb-8 leading-relaxed">
+                Acompañamos a quienes viven en situación de exclusión: migrantes, personas privadas de libertad, personas vulnerables. Trabajamos por el respeto de los derechos humanos y la construcción de una sociedad más justa y solidaria.
+            </p>
+        </div>
+
+        <div>
+            <img class="w-full h-auto rounded-lg shadow-xl mb-6" src="/Users/estudiante/Desktop/tailwind caritas/assets/emergencias y ayuda.png" alt="Voluntarios de Cáritas sonriendo">
+            <h3 class="text-3xl font-bold text-red-700 mb-4">Emergencias y ayuda humanitaria</h3>
+            <p class="text-gray-700 mb-8 leading-relaxed">
+                Respondemos con rapidez ante desastres naturales y crisis sociales, brindando asistencia inmediata y apoyando la reconstrucción de comunidades. Nuestra misión es estar presentes cuando más se nos necesita.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="bg-gray-50 py-16 text-center">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-800 mb-4">
+            Únete y transforma vidas
+        </h2>
+        <p class="text-lg text-gray-600 mb-8">
+            Cada acción cuenta. Con tu apoyo, Cáritas Bolivia puede seguir llevando esperanza a miles de personas y comunidades. Hazte parte de esta misión solidaria.
+        </p>
+        <a href="#" class="inline-block px-10 py-4 text-lg font-medium rounded-full text-white bg-blue-600 hover:bg-blue-700 transition duration-150 shadow-lg hover:shadow-xl">
+            Haz tu donación
+        </a>
+    </div>
+</section>
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+    
+    <h3 class="text-2xl font-bold text-red-700 mb-16">Nuestros Financiadores</h3> 
+
+    <div class="flex flex-wrap justify-center items-center gap-x-10 gap-y-6 opacity-75">
+        
+        <img class="h-10 sm:h-12 
+                    transition duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:opacity-100" 
+             src="/Users/estudiante/Desktop/tailwind caritas/assets/logo caritas alemania.png" alt=" alt="Caritas Alemania">
+             
+        <img class="h-10 sm:h-12 
+                    transition duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:opacity-100" 
+             src="/Users/estudiante/Desktop/tailwind caritas/assets/logo Alemania .png" alt="Cooperación Alemana">
+             
+        <img class="h-10 sm:h-12 
+                    transition duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:opacity-100" 
+             src="/Users/estudiante/Desktop/tailwind caritas/assets/logo Samu Foundation.png" alt="SAMU Fundacion">
+             
+        <img class="h-10 sm:h-12 
+                    transition duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:opacity-100" 
+             src="/Users/estudiante/Desktop/tailwind caritas/assets/logo Acnur.jpg" alt="UNHCR ACNUR">
+             
+        <img class="h-10 sm:h-12 
+                    transition duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:opacity-100" 
+             src="/Users/estudiante/Desktop/tailwind caritas/assets/logo programa.png" alt="Programa Mundial de Alimentos">
+             
+        <img class="h-10 sm:h-12 
+                    transition duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:opacity-100" 
+             src="/Users/estudiante/Desktop/tailwind caritas/assets/logo mariamarina.png" alt="IOM CIM" alt="WFP" alt="Catholic Relief Services">
+             
+        <img class="h-10 sm:h-12 
+                    transition duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:opacity-100" 
+             src="/Users/estudiante/Desktop/tailwind caritas/assets/logo OIM.png" alt="WFP" alt="OIM CIM">
+             
+        <img class="h-10 sm:h-12 
+                    transition duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:opacity-100" 
+             src="/Users/estudiante/Desktop/tailwind caritas/assets/logo CRS.png" alt="IOM CIM" alt="Medicor Foundation">
+             
+        <img class="h-10 sm:h-12 
+                    transition duration-300 ease-in-out 
+                    hover:-translate-y-1 hover:shadow-lg hover:opacity-100" 
+             src="/Users/estudiante/Desktop/tailwind caritas/assets/logo MEDICOR.png" alt="IOM CIM" alt="Maria Marina Foundation">
+        
+    </div>
+
+</section> 
+</main>
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<footer class="bg-white border-t border-gray-200 pt-10 pb-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid md:grid-cols-2 gap-x-40 gap-y-8 pb-8">
+            
+            <div>
+                <h4 class="text-xl font-bold text-gray-800 mb-6">Contacto principal</h4> 
+                
+                <p class="text-gray-600 mb-1">
+                    <span class="font-medium">Teléfono:</span> +591 22406240 / +591 22406206
+                </p>
+                
+                <p class="text-gray-600 mb-4">
+                    <span class="font-medium">Email:</span> recepcion@caritasbolivia.org
+                </p>
+                
+                <p class="text-gray-600">
+                    <span class="font-medium">Dirección:</span> Edificio Juan Pablo II, Calle Pichincha Nº 1050, La Paz, Bolivia (Pastoral Cáritas).
+                </p>
+            </div>
+
+            <div class="mt-8 md:mt-0">
+                <h4 class="text-xl font-bold text-gray-800 mb-6">Social Media</h4>
+                
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-blue-500 transition duration-150" aria-label="Twitter">
+                        <i class="fab fa-twitter text-2xl"></i>
+                    </a>
+                    <a href="https://www.facebook.com/PastoralSocialCaritasBolivia" class="text-gray-400 hover:text-blue-700 transition duration-150" aria-label="Facebook">
+                        <i class="fab fa-facebook-f text-2xl"></i>
+                    </a>
+                    <a href="" class="text-gray-400 hover:text-red-600 transition duration-150" aria-label="YouTube">
+                        <i class="fab fa-youtube text-2xl"></i>
+                    </a>
+                    <a href="https://www.instagram.com/caritasbolivia/?hl=es" class="text-gray-400 hover:text-pink-600 transition duration-150" aria-label="Instagram">
+                        <i class="fab fa-instagram text-2xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-100 mt-6 pt-4">
+            <p class="text-sm text-gray-500 text-center">
+                Copyright © 2025 Pastoral Social Cáritas Bolivia · Todos los derechos reservados.
+            </p>
+        </div>
+    </div>
+</footer>
+
+<body>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // ... (Tus otros scripts van aquí) ...
+    
+            const cards = document.querySelectorAll('.card-container');
+            cards.forEach((card) => {
+                // Activa la clase 'flipped' al pasar el ratón por encima
+                card.addEventListener('mouseenter', function () {
+                    this.classList.add('flipped');
+                });
+                // Remueve la clase 'flipped' al salir el ratón
+                card.addEventListener('mouseleave', function () {
+                    this.classList.remove('flipped');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
